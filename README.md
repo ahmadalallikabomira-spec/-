@@ -1,0 +1,1 @@
+https://admin.typeform.com/auth/okta/callback?consents=eyJ0ZXJtcyI6dHJ1ZSwiY29uc2VudHMiOnRydWUsIm1hcmtldGluZyI6dHJ1ZSwidGFpbG9yVG9OZWVkc0FncmVlZCI6dHJ1ZSwidGhpcmRQYXJ0aWVzQWdyZWVkIjp0cnVlfQ%3D%3D
